@@ -1,0 +1,23 @@
+---
+globs: src/lib/supabase/**/*.ts
+---
+
+# Supabase 사용 규칙
+
+## 클라이언트/서버 구분
+
+- `client.ts`: 클라이언트 사이드 Supabase 인스턴스
+- `server.ts`: 서버 사이드 Supabase 인스턴스
+- `rls.ts`: Row Level Security 정책 정의
+
+## 인증 규칙
+
+- 이메일/비밀번호 인증과 소셜 로그인(카카오, 네이버, 구글) 지원
+- 인증 관련 로직은 `lib/auth.ts`에서 관리
+- 미들웨어를 통한 권한 검사 구현
+
+## 데이터베이스 사용
+
+- TypeScript 타입은 `schemas/` 디렉토리에 정의
+- Server Actions에서 데이터베이스 조작
+- RLS 정책을 통한 데이터 접근 제어

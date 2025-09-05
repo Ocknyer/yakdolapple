@@ -1,0 +1,20 @@
+---
+alwaysApply: true
+---
+
+# 기술 스택 가이드
+
+## 프레임워크 & 라이브러리
+
+- Next.js App Router를 사용하여 서버 컴포넌트와 클라이언트 컴포넌트를 구분하여 사용
+- TailwindCSS와 shadcn/ui를 사용하여 UI 구현
+- Zustand를 사용한 상태 관리
+- Zod를 사용한 데이터 유효성 검증
+- Supabase를 사용한 데이터베이스, 인증, 스토리지 관리
+
+## 코드 작성 규칙
+
+- TypeScript strict 모드 사용
+- Server Actions를 사용한 데이터 변경 작업 구현
+- Middleware를 통한 권한 제어 구현
+- 소셜 로그인(카카오, 네이버, 구글) 구현시 Supabase Auth 사용
